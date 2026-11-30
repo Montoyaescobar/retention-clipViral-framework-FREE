@@ -1,4 +1,4 @@
-# Fábrica de Reels y Shorts Narrados (Orquestación de 6 Agentes + Remotion)
+# Fábrica de Reels y Shorts Narrados Por Locutor Con Tecnicas De Ganchos Para Retencion de Views (Orquestación de 6 Agentes + Remotion)
 
 Pipeline modular e independiente de plataforma para investigar tendencias en YouTube, escribir guiones de alta retención con la estructura de **8 piezas (montaña rusa de curiosidad)**, recortar gameplay vertical (`1080×1920`, `1:1` centrado), generar locución en español (**Kokoro-82M local** o **Gemini TTS**), diseñar edición audiovisual sincronizada y renderizar el video final en **Remotion** con subtítulos palabra por palabra alineados con **Whisper**.
 
