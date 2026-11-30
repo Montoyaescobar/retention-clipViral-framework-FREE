@@ -1,0 +1,40 @@
+# Secretos y entorno local
+.env
+*.local
+
+# Entornos virtuales y dependencias
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.remotion/
+
+# Salidas, cachés, planes y renders pesados
+Generador Clips/output/*
+!Generador Clips/output/LEEME.txt
+Generador Clips/plans/*
+!Generador Clips/plans/LEEME.txt
+Editor de clips/output/
+Editor de clips/cache/
+Editor de clips/previews/
+
+# Modelos pesados descargables
+Generador Clips/models/kokoro/*.onnx
+Generador Clips/models/kokoro/*.bin
+*.onnx
+*.bin
+
+# Multimedia generada / temporal
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.tmp
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini

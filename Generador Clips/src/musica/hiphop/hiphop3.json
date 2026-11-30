@@ -1,0 +1,51 @@
+{
+  "track_id": "hiphop3",
+  "category": "hiphop",
+  "file_path": "C:\\Users\\TU_NOMBRE_DE_USUARIO\\Desktop\\Fabrica_Clips_Definitiva\\Generador Clips\\src\\musica\\hiphop\\hiphop3.mp3",
+  "duration_sec": 224.2,
+  "subgenre": "Modern Energetic Soul-Hip-Hop triunfal con sample vocal brillante",
+  "mood": ["triunfal", "confiado", "dinámico", "moderno", "actitud", "motivador"],
+  "energy_level": "alta",
+  "has_vocals": true,
+  "vocal_notes": "Sample vocal agudo rítmico de fondo; no compite demasiado si se mantiene en ~0.10 bajo diálogo.",
+  "recommended_bgm_volume": {
+    "with_dialogue": 0.10,
+    "action_no_dialogue": 0.22
+  },
+  "summary": "Beat hip-hop moderno, rápido y con vibra de victoria total. Mezcla samples vocales brillantes con una base rítmica contundente que da sensación de dominio y nivel pro.",
+  "ideal_for_moments": [
+    "escapes exitosos y jugadas de alto nivel (skill/pro play)",
+    "momentos 'flex', demostraciones de dinero o botín grande",
+    "showcases dinámicos de coches, tuneos o persecuciones controladas",
+    "victorias limpias con ritmo moderno y adictivo"
+  ],
+  "avoid_for_moments": [
+    "momentos tristes, lentos o de suspenso silencioso"
+  ],
+  "sections": [
+    {
+      "name": "intro_brillante_rapida",
+      "start_sec": 0.0,
+      "end_sec": 10.0,
+      "intensity": "media_alta",
+      "description": "Arranque rápido y directo que entra al ritmo casi sin espera.",
+      "best_use": "Clips cortos (15-30s) que necesitan ritmo fuerte desde el segundo 0."
+    },
+    {
+      "name": "verso_ritmico_pro",
+      "start_sec": 10.0,
+      "end_sec": 70.0,
+      "intensity": "alta",
+      "description": "Base firme y constante con mucha actitud y momentum.",
+      "best_use": "Secuencia principal de acción fluida, conducción rápida o atraco ejecutado con maestría."
+    },
+    {
+      "name": "puente_y_estallido_triunfal",
+      "start_sec": 100.0,
+      "end_sec": 165.0,
+      "intensity": "alta",
+      "description": "Breve bajada atmosférica que relanza el beat con fuerza triunfal.",
+      "best_use": "Momento decisivo donde el jugador remonta o asegura la victoria."
+    }
+  ]
+}

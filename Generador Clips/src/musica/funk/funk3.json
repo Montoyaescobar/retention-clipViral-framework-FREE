@@ -1,0 +1,60 @@
+{
+  "track_id": "funk3",
+  "category": "funk",
+  "file_path": "C:\\Users\\TU_NOMBRE_DE_USUARIO\\Desktop\\Fabrica_Clips_Definitiva\\Generador Clips\\src\\musica\\funk\\funk3.mp3",
+  "duration_sec": 380.6,
+  "subgenre": "Synthwave / Outrun 80s retro-futurista (vibra Vice City / GTA 6)",
+  "mood": ["cinematográfico", "nostálgico", "vibrante", "nocturno", "vice_city", "fluido"],
+  "energy_level": "media_alta",
+  "has_vocals": false,
+  "vocal_notes": "100% instrumental con sintetizadores brillantes; funciona perfecto tanto solo como debajo de voz.",
+  "recommended_bgm_volume": {
+    "with_dialogue": 0.12,
+    "action_no_dialogue": 0.25
+  },
+  "summary": "Synthwave ochentero luminoso y envolvente con arpegios rápidos, sintetizadores cálidos y estética pura de Miami / Vice City. Ideal para destacar visuales espectaculares y conducción.",
+  "ideal_for_moments": [
+    "clips de GTA 6 / estética Vice City y neón",
+    "showcases de gráficos realistas (8K, RTX, atardeceres, agua, reflejos)",
+    "conducción nocturna o carreras en autos deportivos",
+    "intros cinematográficas y transiciones con vibra retro-moderna"
+  ],
+  "avoid_for_moments": [
+    "fails cómicos absurdos",
+    "escenas de terror o pánico extremo"
+  ],
+  "sections": [
+    {
+      "name": "intro_arpegio_brillante",
+      "start_sec": 0.0,
+      "end_sec": 16.0,
+      "intensity": "media_creciente",
+      "description": "Arpegios de sintetizador luminosos que abren con aire épico-nostálgico.",
+      "best_use": "Apertura visual de paisajes, atardeceres o primeros segundos de un showcase gráfico."
+    },
+    {
+      "name": "ritmo_outrun_principal",
+      "start_sec": 16.0,
+      "end_sec": 115.0,
+      "intensity": "media_alta",
+      "description": "Ritmo synthwave constante, melódico y muy fluido que mantiene alta retención sin cansar.",
+      "best_use": "Cuerpo principal de clips de gráficos, físicas, conducción y recorridos cinematográficos."
+    },
+    {
+      "name": "puente_nostalgico",
+      "start_sec": 190.0,
+      "end_sec": 235.0,
+      "intensity": "baja_media",
+      "description": "Sección más atmosférica y soñadora con pads cálidos antes de volver a subir.",
+      "best_use": "Tomas lentas, detalles de iluminación volumétrica o narración envolvente."
+    },
+    {
+      "name": "climax_synthwave",
+      "start_sec": 235.0,
+      "end_sec": 340.0,
+      "intensity": "alta",
+      "description": "Regreso enérgico con toda la melodía principal y máxima brillantez.",
+      "best_use": "Escenas más impactantes del clip o cierre memorable."
+    }
+  ]
+}

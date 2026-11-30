@@ -1,0 +1,52 @@
+{
+  "track_id": "hiphop1",
+  "category": "hiphop",
+  "file_path": "C:\\Users\\TU_NOMBRE_DE_USUARIO\\Desktop\\Fabrica_Clips_Definitiva\\Generador Clips\\src\\musica\\hiphop\\hiphop1.mp3",
+  "duration_sec": 129.2,
+  "subgenre": "Soulful Boom-Bap Hip-Hop emotivo e inspirador con piano y coros soul",
+  "mood": ["emotivo", "inspirador", "cálido", "nostálgico", "triunfal_suave"],
+  "energy_level": "media",
+  "has_vocals": true,
+  "vocal_notes": "Tiene coros soul melódicos ('oooh') sin letra densa; acompaña muy bien historias habladas a volumen moderado.",
+  "recommended_bgm_volume": {
+    "with_dialogue": 0.11,
+    "action_no_dialogue": 0.22
+  },
+  "summary": "Beat hip-hop clásico cargado de emoción, con piano cálido, coros soul y batería firme pero limpia. Transmite corazón, esfuerzo y recompensa.",
+  "ideal_for_moments": [
+    "historias personales o emotivas dentro del gameplay",
+    "momentos de superación, esfuerzo o recompensas merecidas",
+    "llamadas emotivas o finales conmovedores",
+    "storytelling cercano que busca conectar con el espectador"
+  ],
+  "avoid_for_moments": [
+    "caos cómico o burlas",
+    "tiroteos violentos o persecuciones de puro pánico"
+  ],
+  "sections": [
+    {
+      "name": "intro_piano_soul",
+      "start_sec": 0.0,
+      "end_sec": 12.0,
+      "intensity": "baja",
+      "description": "Piano emotivo con coro soul suave preparando el ambiente sentimental.",
+      "best_use": "Inicio de una anécdota emotiva o revelación personal."
+    },
+    {
+      "name": "beat_principal_emotivo",
+      "start_sec": 12.0,
+      "end_sec": 53.0,
+      "intensity": "media",
+      "description": "Entra la batería boom-bap cálida manteniendo el piano y los coros soul inspiradores.",
+      "best_use": "Desarrollo del clip donde se combina buena jugada con historia emotiva."
+    },
+    {
+      "name": "respiro_y_cierre_inspirador",
+      "start_sec": 53.0,
+      "end_sec": 115.0,
+      "intensity": "media",
+      "description": "Breve pausa melódica seguida del regreso completo del beat hasta un cierre suave.",
+      "best_use": "Resolución emotiva, celebración sincera o llamada final."
+    }
+  ]
+}

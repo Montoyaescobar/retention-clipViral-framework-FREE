@@ -1,0 +1,60 @@
+{
+  "track_id": "funk2",
+  "category": "funk",
+  "file_path": "C:\\Users\\TU_NOMBRE_DE_USUARIO\\Desktop\\Fabrica_Clips_Definitiva\\Generador Clips\\src\\musica\\funk\\funk2.mp3",
+  "duration_sec": 215.2,
+  "subgenre": "Future House / Electro-Funk energético de club con vocal chops",
+  "mood": ["enérgico", "divertido", "dinámico", "festivo", "rápido"],
+  "energy_level": "muy_alta",
+  "has_vocals": true,
+  "vocal_notes": "Tiene vocal chops repetitivos ('la-la-la', 'if you wanna feel the love'); bajar volumen a ~0.08 si hay diálogo hablado encima.",
+  "recommended_bgm_volume": {
+    "with_dialogue": 0.08,
+    "action_no_dialogue": 0.22
+  },
+  "summary": "Track dance/electro-funk súper pegajoso con ritmo constante a 4 tiempos, buildups tensos y drops explosivos llenos de energía positiva y movimiento.",
+  "ideal_for_moments": [
+    "montajes rápidos y cortes dinámicos",
+    "celebraciones, victorias y recompensas",
+    "retos divertidos con ritmo acelerado",
+    "jugadas estilosas o maniobras espectaculares en autos"
+  ],
+  "avoid_for_moments": [
+    "escenas tristes, emotivas o serias",
+    "momentos con mucho diálogo importante donde los vocal chops puedan distraer"
+  ],
+  "sections": [
+    {
+      "name": "intro_beat_limpio",
+      "start_sec": 0.0,
+      "end_sec": 20.0,
+      "intensity": "media",
+      "description": "Batería house limpia y firme que marca el pulso sin saturar.",
+      "best_use": "Inicio rápido mientras se introduce el reto o el objetivo del clip."
+    },
+    {
+      "name": "buildup_vocal_1",
+      "start_sec": 35.0,
+      "end_sec": 58.0,
+      "intensity": "alta_creciente",
+      "description": "Subida progresiva con vocales acelerando hasta el estallido.",
+      "best_use": "Cuenta regresiva o preparación justo antes de una jugada grande."
+    },
+    {
+      "name": "drop_electro_1",
+      "start_sec": 58.0,
+      "end_sec": 92.0,
+      "intensity": "muy_alta",
+      "description": "Drop explosivo con bajo funk-house rebotón y energía máxima.",
+      "best_use": "Clímax festivo, secuencia de acción divertida o montaje de mejores momentos."
+    },
+    {
+      "name": "breakdown_y_drop_2",
+      "start_sec": 122.0,
+      "end_sec": 175.0,
+      "intensity": "muy_alta",
+      "description": "Segundo buildup intenso seguido de un drop aún más potente.",
+      "best_use": "Clips largos (45-60s) que necesitan un segundo pico de energía."
+    }
+  ]
+}

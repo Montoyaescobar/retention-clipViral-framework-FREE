@@ -1,0 +1,6 @@
+============================================================
+PLANES DE GUION (.JSON)
+============================================================
+
+Guarda aqui los archivos JSON entregados por el agente Guionista (prompts/01_GUIONISTA.md) antes de ejecutar el Extractor (main.py) y el Locutor (locutor.py).
+Ejemplo: plans/mi_primer_reel.json

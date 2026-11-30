@@ -1,0 +1,16 @@
+============================================================
+EFECTOS DE SONIDO (SFX) Y CATALOGO MAESTRO
+============================================================
+
+1. IMPORTANTE - PERSONALIZA TUS EFECTOS DE SONIDO:
+   Se incluyen las carpetas de efectos por categoria junto al catalogo maestro "catalogo_sfx.json".
+   Puedes quitar, reemplazar o sumar tus propios efectos .wav / .mp3 segun el estilo de tu canal.
+
+2. POR QUE EXISTE "catalogo_sfx.json":
+   El Pre-editor Social NO abre ni escucha los audios uno por uno; consulta unicamente "catalogo_sfx.json" para copiar rutas exactas existentes en disco.
+
+3. SI AGREGAS, QUITAS O RENOMBRAS EFECTOS:
+   El modelo encargado de asignar los SFX es el Pre-editor Social.
+   Si modificas los archivos dentro de esta carpeta:
+   a) Actualiza las rutas y listas dentro de "catalogo_sfx.json" (puedes pedirle a cualquier agente de IA: "Escanea src/Efectos de sonido y regenera catalogo_sfx.json con mis rutas reales").
+   b) Si creas categorias nuevas, actualiza la lista de categorias recomendadas en la seccion "8. EFECTOS DE SONIDO" de prompts/04_PRE_EDITOR_SOCIAL.md (y Generador Clips/PROMPT_SOCIAL_MANAGER.md).

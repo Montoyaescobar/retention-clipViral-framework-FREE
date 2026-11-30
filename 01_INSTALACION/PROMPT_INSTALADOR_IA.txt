@@ -1,0 +1,13 @@
+Lee completo `01_INSTALACION/LEEME_INSTALACION.md` y `00_LEEME_PRIMERO.md`. Quiero dejar instalada y funcionando toda esta orquestación en mi computadora paso a paso:
+
+1. Verifica si ya tengo instalados Python 3.12, Node.js LTS y FFmpeg (`--version`). Si falta alguno en Windows, instálalo con `winget`.
+2. Detecta la ruta real donde tengo abierta esta carpeta `Fabrica_Clips_Definitiva` y reemplaza todas las referencias de ejemplo `C:\Users\TU_NOMBRE_DE_USUARIO\Desktop\Fabrica_Clips_Definitiva` (incluyendo formato con doble barra `\\` en los `.json`) por mi ruta real actual.
+3. Dentro de `Generador Clips`, si no existe `.env`, créalo copiando `.env.example`.
+4. Crea los entornos limpios sin tocar nada fuera del proyecto:
+   - En `Generador Clips`: `python -m venv .venv` e instala `requirements.txt`.
+   - En `Generador Clips\remotion-editor`: ejecuta `npm.cmd install`.
+   - En `Editor de clips`: `python -m venv .venv` e instala `requirements.txt`.
+5. Pregúntame qué motor de voz prefiero antes de descargar modelos pesados:
+   - Opción A: Gemini TTS (en la nube, 0 MB de descarga; indícame dónde pegar mi `GEMINI_API_KEY` en `Generador Clips\.env` y ajusta `prompts/03_LOCUTOR.md` si lo quiero por defecto).
+   - Opción B: Kokoro-82M local (gratis y sin límites; descarga `kokoro-v1.0.onnx` y `voices-v1.0.bin` del release `model-files-v1.0` de `thewh1teagle/kokoro-onnx` dentro de `Generador Clips\models\kokoro\`).
+6. Al finalizar, ejecuta `main.py --check` y `locutor.py --check` dentro de `Generador Clips`, y recuérdame qué archivos de mi marca debo personalizar (logo en `src/logo/`, stickers en `src/reactions/` y mi despedida en `prompts/01_GUIONISTA.md`).

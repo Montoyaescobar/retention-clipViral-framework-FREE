@@ -1,0 +1,70 @@
+{
+  "track_id": "epic1",
+  "category": "epica",
+  "file_path": "C:\\Users\\TU_NOMBRE_DE_USUARIO\\Desktop\\Fabrica_Clips_Definitiva\\Generador Clips\\src\\musica\\epica\\epic1.mp3",
+  "duration_sec": 127.5,
+  "subgenre": "Trap épico cinemático oscuro con flauta étnica y bajos 808 agresivos",
+  "mood": ["crisis", "tensión", "épico", "adrenalina", "oscuro", "impacto"],
+  "energy_level": "muy_alta",
+  "has_vocals": false,
+  "vocal_notes": "Instrumental; solo incluye un breve ad-lib 'switch' en cambios de ritmo. No interfiere con voces.",
+  "recommended_bgm_volume": {
+    "with_dialogue": 0.10,
+    "action_no_dialogue": 0.22
+  },
+  "summary": "Beat trap cinematográfico con flauta mística de suspenso que explota en drops pesados con bajos 808 y percusión agresiva. Ideal para escalar tensión hasta un clímax intenso.",
+  "ideal_for_moments": [
+    "persecuciones policiales al límite",
+    "momentos de crisis o peligro extremo",
+    "tiroteos, explosiones y atracos de alto riesgo",
+    "enfrentamientos contra jefes o clímax decisivos",
+    "cuentas regresivas con mucha adrenalina"
+  ],
+  "avoid_for_moments": [
+    "historias emotivas o sentimentales",
+    "fails cómicos ligeros",
+    "paseos relajados o charlas tranquilas"
+  ],
+  "sections": [
+    {
+      "name": "intro_suspenso_flauta",
+      "start_sec": 0.0,
+      "end_sec": 21.0,
+      "intensity": "media_creciente",
+      "description": "Flauta atmosférica mística con tensión creciente y riser previo al golpe.",
+      "best_use": "Arranque de un clip antes de que explote la acción (ej. entrando al banco o viendo llegar la policía)."
+    },
+    {
+      "name": "drop_1_impacto_808",
+      "start_sec": 21.0,
+      "end_sec": 43.0,
+      "intensity": "muy_alta",
+      "description": "Drop contundente con bajos 808 pesados, batería trap dura y flauta protagonista.",
+      "best_use": "Clímax inmediato: explosión de bóveda, tiroteo intenso o escape a toda velocidad."
+    },
+    {
+      "name": "switch_percusivo_1",
+      "start_sec": 43.0,
+      "end_sec": 63.0,
+      "intensity": "alta",
+      "description": "Cambio de ritmo más rápido con percusión tribal/darbuka y mucha energía dinámica.",
+      "best_use": "Secuencias con cortes rápidos, esquives imposibles o maniobras de alta precisión."
+    },
+    {
+      "name": "breakdown_tenso",
+      "start_sec": 74.0,
+      "end_sec": 86.0,
+      "intensity": "baja_tensa",
+      "description": "Pausa atmosférica con flauta solitaria que baja las pulsaciones antes del remate final.",
+      "best_use": "Momento de silencio tenso o revelación justo antes del último golpe del clip."
+    },
+    {
+      "name": "drop_final_epico",
+      "start_sec": 86.0,
+      "end_sec": 120.0,
+      "intensity": "muy_alta",
+      "description": "Regreso explosivo con percusión acelerada y cierre épico contundente.",
+      "best_use": "Resolución épica de un clip de acción o clutch final."
+    }
+  ]
+}

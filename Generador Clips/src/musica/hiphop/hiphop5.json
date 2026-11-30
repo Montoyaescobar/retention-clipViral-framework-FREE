@@ -1,0 +1,52 @@
+{
+  "track_id": "hiphop5",
+  "category": "hiphop",
+  "file_path": "C:\\Users\\TU_NOMBRE_DE_USUARIO\\Desktop\\Fabrica_Clips_Definitiva\\Generador Clips\\src\\musica\\hiphop\\hiphop5.mp3",
+  "duration_sec": 186.7,
+  "subgenre": "West Coast Chill G-Funk / Lo-Fi Hip-Hop (vibra GTA San Andreas relajada)",
+  "mood": ["chill", "relajado", "west_coast", "nostálgico", "suave", "urbano_tranquilo"],
+  "energy_level": "baja",
+  "has_vocals": false,
+  "vocal_notes": "100% instrumental, minimalista y muy limpio; el mejor track de la biblioteca para hablar encima sin estorbar.",
+  "recommended_bgm_volume": {
+    "with_dialogue": 0.14,
+    "action_no_dialogue": 0.24
+  },
+  "summary": "Beat chill estilo West Coast / G-Funk suave con piano eléctrico cálido, bajo redondo y sintetizador melódico clásico de GTA. Da un toque relajado, nostálgico y muy agradable.",
+  "ideal_for_moments": [
+    "conducción tranquila por la ciudad o exploración libre",
+    "charlas, explicaciones largas o datos curiosos de GTA",
+    "momentos relajados, nostálgicos o de baja intensidad",
+    "detalles de físicas/gráficos lentos donde no se busca adrenalina"
+  ],
+  "avoid_for_moments": [
+    "persecuciones intensas, explosiones o pánico",
+    "cortes frenéticos de alta adrenalina"
+  ],
+  "sections": [
+    {
+      "name": "groove_rhodes_chill",
+      "start_sec": 0.0,
+      "end_sec": 62.0,
+      "intensity": "baja",
+      "description": "Piano eléctrico suave y beat relajado muy limpio para narración o diálogo.",
+      "best_use": "Inicio y desarrollo de clips conversacionales o paseos tranquilos."
+    },
+    {
+      "name": "melodia_gfunk_west_coast",
+      "start_sec": 62.0,
+      "end_sec": 98.0,
+      "intensity": "baja_media",
+      "description": "Entra el sintetizador melódico clásico estilo West Coast/San Andreas.",
+      "best_use": "Momento estrella de conducción chill, atardecer o nostalgia pura de GTA."
+    },
+    {
+      "name": "groove_final_suave",
+      "start_sec": 98.0,
+      "end_sec": 175.0,
+      "intensity": "baja",
+      "description": "Alterna entre el piano eléctrico limpio y el sinte West Coast hasta el cierre.",
+      "best_use": "Clips largos con voz en off o demostraciones visuales calmadas."
+    }
+  ]
+}

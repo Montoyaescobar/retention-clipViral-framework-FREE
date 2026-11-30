@@ -1,0 +1,60 @@
+{
+  "track_id": "funk1",
+  "category": "funk",
+  "file_path": "C:\\Users\\TU_NOMBRE_DE_USUARIO\\Desktop\\Fabrica_Clips_Definitiva\\Generador Clips\\src\\musica\\funk\\funk1.mp3",
+  "duration_sec": 164.6,
+  "subgenre": "Chill Funk / Neo-Soul elegante con sintetizadores cálidos y vientos suaves",
+  "mood": ["relajado", "elegante", "cool", "agradable", "cálido"],
+  "energy_level": "baja_media",
+  "has_vocals": false,
+  "vocal_notes": "100% instrumental y muy limpio; excelente como cama musical debajo de diálogos largos.",
+  "recommended_bgm_volume": {
+    "with_dialogue": 0.13,
+    "action_no_dialogue": 0.24
+  },
+  "summary": "Groove funk suave y sofisticado con acordes de teclado cálidos, trompeta sutil y bajo con estilo. Crea un ambiente moderno, agradable y nada invasivo.",
+  "ideal_for_moments": [
+    "explicaciones de retos o reglas con buen rollo",
+    "paseos tranquilos explorando el mapa o probando gráficos",
+    "momentos cool, seguros y con estilo",
+    "transiciones relajadas o victorias limpias sin caos"
+  ],
+  "avoid_for_moments": [
+    "persecuciones frenéticas o pánico",
+    "tiroteos, explosiones o crisis urgentes"
+  ],
+  "sections": [
+    {
+      "name": "intro_atmosferica_calida",
+      "start_sec": 0.0,
+      "end_sec": 29.0,
+      "intensity": "baja",
+      "description": "Pads cálidos y acordes suaves con vientos delicados sin batería pesada.",
+      "best_use": "Inicio de diálogo, presentación de escenario o ambiente cinematográfico tranquilo."
+    },
+    {
+      "name": "groove_principal_1",
+      "start_sec": 29.0,
+      "end_sec": 74.0,
+      "intensity": "media",
+      "description": "Entra la batería funk relajada con bajo marcado y toques de vientos con mucho estilo.",
+      "best_use": "Desarrollo principal del clip cuando el jugador explica, planea o avanza con calma."
+    },
+    {
+      "name": "puente_suave",
+      "start_sec": 74.0,
+      "end_sec": 92.0,
+      "intensity": "baja",
+      "description": "Respiro melódico con sintetizadores suaves.",
+      "best_use": "Pausa narrativa o cambio de escena tranquilo."
+    },
+    {
+      "name": "groove_principal_2",
+      "start_sec": 92.0,
+      "end_sec": 148.0,
+      "intensity": "media",
+      "description": "Regresa el ritmo funk completo con energía constante y agradable.",
+      "best_use": "Cuerpo completo de clips relajados o showcases visuales."
+    }
+  ]
+}

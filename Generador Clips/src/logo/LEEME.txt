@@ -1,0 +1,20 @@
+============================================================
+LOGO DE TU MARCA (MARCA DE AGUA Y CIERRE CTA)
+============================================================
+
+1. QUE DEBES COLOCAR AQUI:
+   Coloca aqui el archivo de imagen con el logo de tu marca.
+   - Se mostrara automaticamente como marca de agua circular arriba a la derecha durante todo el video.
+   - Tambien aparecera en grande y centrado en la pantalla final difuminada (CTA) junto con tu frase de cierre.
+
+2. NOMBRE EXACTO OBLIGATORIO:
+   Debes nombrar el archivo exactamente como:
+   - Logo de la marca.jpg   (recomendado)
+   - Tambien se aceptan automaticamente: Logo de la marca.png, Logo de la marca.jpeg o Logo de la marca.webp
+   * Consejo visual: usa un logo centrado sobre fondo oscuro o cuadrado (ej. 1024x1024 px) porque Remotion lo recorta en circulo.
+
+3. SI LE CAMBIAS EL NOMBRE O LA RUTA:
+   El encargado de buscar este archivo y renderizarlo es el Editor Final.
+   Si decides llamarlo distinto (ejemplo: mi_logo.png), debes actualizar:
+   a) Codigo: Editor de clips/config.py (funcion _resolve_brand_logo y constante BRAND_LOGO_PATH).
+   b) Prompt del agente: prompts/05_EDITOR_FINAL.md (y Editor de clips/.agents/skills/clip-editor/SKILL.md), avisandole el nuevo nombre exacto del archivo.

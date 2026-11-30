@@ -1,0 +1,59 @@
+{
+  "track_id": "hiphop2",
+  "category": "hiphop",
+  "file_path": "C:\\Users\\TU_NOMBRE_DE_USUARIO\\Desktop\\Fabrica_Clips_Definitiva\\Generador Clips\\src\\musica\\hiphop\\hiphop2.mp3",
+  "duration_sec": 224.6,
+  "subgenre": "Classic Vintage Soul-Sample Boom-Bap con trompetas y scratches",
+  "mood": ["urbano", "carismático", "clásico_gta", "astuto", "confiado"],
+  "energy_level": "media_alta",
+  "has_vocals": true,
+  "vocal_notes": "Samples vocales soul agudos ('chipmunk soul') en algunas secciones; usar volumen bajo (~0.09) si hay mucho diálogo.",
+  "recommended_bgm_volume": {
+    "with_dialogue": 0.09,
+    "action_no_dialogue": 0.21
+  },
+  "summary": "Boom-bap noventero con samples de soul vintage, vientos marcados y cortes con scratch. Tiene una vibra callejera muy carismática y clásica de atracos en GTA.",
+  "ideal_for_moments": [
+    "atracos ingeniosos o jugadas limpias con estilo",
+    "intros urbanas y momentos icónicos de GTA",
+    "planes astutos o demostraciones de confianza del jugador",
+    "escenas callejeras con humor sutil y actitud"
+  ],
+  "avoid_for_moments": [
+    "escenas de horror, tristeza profunda o drama serio"
+  ],
+  "sections": [
+    {
+      "name": "intro_sample_vintage",
+      "start_sec": 0.0,
+      "end_sec": 20.0,
+      "intensity": "media",
+      "description": "Sample de vientos y voces soul retro que arranca con personalidad inmediata.",
+      "best_use": "Hook inicial o presentación del atraco/personaje."
+    },
+    {
+      "name": "groove_boombap_1",
+      "start_sec": 20.0,
+      "end_sec": 62.0,
+      "intensity": "media_alta",
+      "description": "Entra la batería clásica con mucho peso rítmico y ambiente urbano.",
+      "best_use": "Desarrollo de un robo limpio o secuencia callejera con flow."
+    },
+    {
+      "name": "secciones_vocales_y_scratches",
+      "start_sec": 62.0,
+      "end_sec": 100.0,
+      "intensity": "alta",
+      "description": "Sube la expresividad con samples vocales soul y cortes de DJ.",
+      "best_use": "Momentos sin diálogo largo donde la jugada brilla visualmente."
+    },
+    {
+      "name": "groove_instrumental_limpio",
+      "start_sec": 100.0,
+      "end_sec": 155.0,
+      "intensity": "media_alta",
+      "description": "Vuelve el groove boom-bap más limpio con vientos marcados.",
+      "best_use": "Tramos largos con comentarios del jugador encima."
+    }
+  ]
+}

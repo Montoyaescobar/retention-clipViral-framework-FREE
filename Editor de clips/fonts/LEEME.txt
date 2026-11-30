@@ -1,0 +1,11 @@
+============================================================
+TIPOGRAFIAS DEL EDITOR (HOOK, SUBTITULOS Y CALLOUTS)
+============================================================
+
+Incluye Montserrat (Montserrat-Black.ttf por defecto) y Bebas Neue (BebasNeue-Regular.ttf).
+
+SI CAMBIAS O AGREGAS NUEVAS FUENTES:
+1. Codigo: actualiza HOOK_FONT_FILE, BEBAS_FONT_FILE y DEFAULT_FONT_NAME en Editor de clips/config.py.
+2. Prompts de agentes: actualiza:
+   - prompts/05_EDITOR_FINAL.md (y Editor de clips/.agents/skills/clip-editor/SKILL.md)
+   - prompts/04_PRE_EDITOR_SOCIAL.md (campo font_family en overlay_style y subtitle_style).

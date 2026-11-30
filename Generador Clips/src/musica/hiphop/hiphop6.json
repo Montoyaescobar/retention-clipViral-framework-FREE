@@ -1,0 +1,59 @@
+{
+  "track_id": "hiphop6",
+  "category": "hiphop",
+  "file_path": "C:\\Users\\TU_NOMBRE_DE_USUARIO\\Desktop\\Fabrica_Clips_Definitiva\\Generador Clips\\src\\musica\\hiphop\\hiphop6.mp3",
+  "duration_sec": 165.0,
+  "subgenre": "Golden-Era Boom-Bap con trompetas triunfales y coro soul clásico",
+  "mood": ["icónico", "triunfal", "clásico", "poderoso", "urbano_epico"],
+  "energy_level": "alta",
+  "has_vocals": true,
+  "vocal_notes": "Incluye coro soul marcado ('my baby', 'so I thought I needed...'); ideal en partes instrumentales si hay diálogo o a ~0.09.",
+  "recommended_bgm_volume": {
+    "with_dialogue": 0.09,
+    "action_no_dialogue": 0.22
+  },
+  "summary": "Boom-bap clásico con fanfarria de trompetas poderosas y estribillo soul vibrante. Transmite sensación de jugada legendaria, gran golpe o cierre triunfal con mucho estilo.",
+  "ideal_for_moments": [
+    "grandes atracos completados con éxito",
+    "remates legendarios, clutch con estilo y celebraciones de victoria",
+    "presentaciones épicas de personaje o auto con vibra callejera clásica",
+    "cierres memorables de una serie de clips"
+  ],
+  "avoid_for_moments": [
+    "momentos de terror, sigilo silencioso o tristeza"
+  ],
+  "sections": [
+    {
+      "name": "intro_fanfarria_trompetas",
+      "start_sec": 0.0,
+      "end_sec": 12.0,
+      "intensity": "alta",
+      "description": "Trompetas épicas de entrada que anuncian un momento grande.",
+      "best_use": "Hook de impacto o presentación de una jugada legendaria."
+    },
+    {
+      "name": "beat_brass_instrumental",
+      "start_sec": 12.0,
+      "end_sec": 38.0,
+      "intensity": "alta",
+      "description": "Batería boom-bap contundente con trompetas poderosas y sin letra densa.",
+      "best_use": "Mejor sección para colocar debajo de diálogos durante acción o escape."
+    },
+    {
+      "name": "coro_soul_triunfal",
+      "start_sec": 38.0,
+      "end_sec": 75.0,
+      "intensity": "alta",
+      "description": "Entra el coro soul enérgico elevando la sensación de victoria.",
+      "best_use": "Celebración, recuento de botín o cierre épico sin mucho diálogo."
+    },
+    {
+      "name": "puente_y_regreso_trompetas",
+      "start_sec": 75.0,
+      "end_sec": 145.0,
+      "intensity": "alta",
+      "description": "Corte vocal rítmico que vuelve a explotar con las trompetas principales.",
+      "best_use": "Remate final de un clip largo."
+    }
+  ]
+}

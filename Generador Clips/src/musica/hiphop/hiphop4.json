@@ -1,0 +1,51 @@
+{
+  "track_id": "hiphop4",
+  "category": "hiphop",
+  "file_path": "C:\\Users\\TU_NOMBRE_DE_USUARIO\\Desktop\\Fabrica_Clips_Definitiva\\Generador Clips\\src\\musica\\hiphop\\hiphop4.mp3",
+  "duration_sec": 207.6,
+  "subgenre": "Upbeat Funky Hip-Hop / Brass Groove juguetón con trompetas y scratches",
+  "mood": ["divertido", "alegre", "juguetón", "cómico", "travieso", "dinámico"],
+  "energy_level": "alta",
+  "has_vocals": false,
+  "vocal_notes": "Solo exclamaciones puntuales ('woo!', 'yeah!') y scratches; muy amigable con diálogos y risas.",
+  "recommended_bgm_volume": {
+    "with_dialogue": 0.11,
+    "action_no_dialogue": 0.23
+  },
+  "summary": "Hip-hop súper funky y alegre con trompetas explosivas, guitarra rítmica, scratches y energía traviesa. Aporta comedia, carisma y ritmo contagioso al instante.",
+  "ideal_for_moments": [
+    "fails graciosos, troleos y caos divertido",
+    "robos o retos con mucho humor y reacciones cómicas",
+    "burlas amistosas, bromas en multijugador o situaciones absurdas",
+    "intros llenas de energía positiva y buena vibra"
+  ],
+  "avoid_for_moments": [
+    "escenas tristes, emotivas o de tensión oscura/seria"
+  ],
+  "sections": [
+    {
+      "name": "intro_trompetas_funky",
+      "start_sec": 0.0,
+      "end_sec": 15.0,
+      "intensity": "alta",
+      "description": "Entrada súper llamativa con guitarra funky, trompetas y golpe de batería.",
+      "best_use": "Arranque inmediato de un clip gracioso o reto divertido."
+    },
+    {
+      "name": "groove_alegre_1",
+      "start_sec": 15.0,
+      "end_sec": 68.0,
+      "intensity": "alta",
+      "description": "Ritmo rebotón con brass potente, 'woo!' y cambios juguetones.",
+      "best_use": "Desarrollo de una secuencia cómica, troleo o atraco caótico divertido."
+    },
+    {
+      "name": "corte_scratch_y_groove_2",
+      "start_sec": 70.0,
+      "end_sec": 145.0,
+      "intensity": "alta",
+      "description": "Cortes de scratch ideales para remates cómicos seguidos del groove principal.",
+      "best_use": "Sincronizar fails, reacciones de burla o momentos inesperados."
+    }
+  ]
+}

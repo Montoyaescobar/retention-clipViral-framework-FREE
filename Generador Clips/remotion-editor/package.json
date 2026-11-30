@@ -1,0 +1,22 @@
+{
+  "name": "generador-clips-remotion-editor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Editor programático de clips virales (1080x1920) en Remotion para Generador Clips",
+  "scripts": {
+    "studio": "remotion studio"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.242",
+    "@remotion/cli": "4.0.242",
+    "@remotion/renderer": "4.0.242",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.1",
+    "@types/react": "18.3.1",
+    "typescript": "5.7.2"
+  }
+}

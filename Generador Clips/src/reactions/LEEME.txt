@@ -1,0 +1,20 @@
+============================================================
+STICKERS DE REACCION (HOOK SUPERIOR Y CALLOUTS)
+============================================================
+
+1. IMPORTANTE - PERSONALIZA ESTOS RECURSOS PARA TU MARCA:
+   Esta carpeta incluye los stickers de ejemplo actuales (skull_*.png) para que puedas probar la orquestacion desde el primer minuto, PERO debes cambiarlos por los stickers/personaje propios de tu marca para diferenciar tus videos.
+
+2. FORMATO Y CONVENCION DE NOMBRES:
+   - Formato recomendado: PNG con fondo transparente (512x512 px o superior).
+   - Nombres esperados por emocion (si mantienes estos nombres exactos, todo funciona sin tocar prompts):
+     skull_ambicion.png, skull_asombro.png, skull_burla.png, skull_celebracion.png,
+     skull_dramaotristeza.png, skull_enojo.png, skull_felicidad.png, skull_locura.png,
+     skull_nerviosoduda.png, skull_panico.png, skull_sospecha.png
+
+3. SI CAMBIAS LOS NOMBRES O AGREGAS NUEVOS STICKERS:
+   El modelo encargado de elegir estos stickers es el Pre-editor Social (Hydrogen).
+   Si agregas stickers nuevos o cambias nombres (ej. mascota_sorpresa.png), debes actualizar:
+   - prompts/04_PRE_EDITOR_SOCIAL.md (y Generador Clips/PROMPT_SOCIAL_MANAGER.md) en las secciones "2. CREATIVIDAD Y REGLAS DEL overlay_text" y "3. REGLAS DE callouts", poniendole la lista exacta de archivos nuevos disponibles. No tienes que hacerlo manual, solo pídelo al modelo que has puesto como Pre-Editor social, dile "He modificado los stickers de la marca, los nuevos stickers ya están en el repositorio (ya debiste de haber pegado los tuyos a la carpeta) generame las nuevas rutas con ellos para empezar a trabajar de ahora en adelante."
+
+RECOMENDACION: Coloca el nombre de tus stickers de acuerdo a la emoción que brindan, asi tu modelo no tendrá que adivinar o hacer doble proceso leyendo la imagen para determinar la emoción.

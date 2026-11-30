@@ -1,0 +1,21 @@
+============================================================
+MUSICA DE FONDO Y FICHAS DESCRIPTIVAS (.JSON)
+============================================================
+
+1. IMPORTANTE - REVISA Y PERSONALIZA TU MUSICA:
+   Esta carpeta incluye las pistas de ejemplo organizadas por clima (epica/, funk/, hiphop/) junto a sus fichas .json ya analizadas.
+   Se recomienda reemplazar o ampliar estas canciones con musica propia o libre de copyright(esta no tiene copyright), acorde a tu marca y plataforma (Instagram / TikTok / YouTube).
+
+2. REGLA CLAVE PARA QUE LA IA ELIJA MUSICA SIN ABRIR MP3:
+   Cada archivo .mp3 dentro de epica/, funk/, hiphop/ (o nuevas subcarpetas) debe tener al lado un archivo .json con el mismo nombre y estos campos:
+   - file_path (ruta real en tu PC al .mp3)
+   - mood, ideal_for_moments, avoid_for_moments, has_vocals
+   - sections[] (con start_sec para alinear el drop con el Nudo/Desenlace)
+
+No te asustes, no necesitas entender la estructura de los json que te estoy mencionando, solo pídeselo a cualquier ia mandándole un json actual de los que ya existen para que te siga creando estos mismos apartir de nueva musica que agregues, esto para que nuestro modelo sepa elegir la musica de acuerdo al momento.
+
+3. SI CAMBIAS CANCIONES, NOMBRES O CARPETAS:
+   El modelo encargado de leer estas fichas es el Pre-editor Social.
+   Si agregas o cambias canciones:
+   a) Crea o actualiza su archivo .json junto al .mp3 con la ruta real de tu PC.
+   b) Si cambias o agregas carpetas de estilos, actualiza la seccion decile: "MUSICA ESTRATEGICA SIN ESCUCHAR MP3" en prompts/04_PRE_EDITOR_SOCIAL.md (y Generador Clips/PROMPT_SOCIAL_MANAGER.md). 
